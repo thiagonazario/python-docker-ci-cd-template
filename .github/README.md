@@ -22,16 +22,17 @@ This repository demonstrates a professional-grade containerization setup for Pyt
    ```bash
    git clone [https://github.com/thiagonazario/python-docker-ci-cd-template.git](https://github.com/thiagonazario/python-docker-ci-cd-template.git)
    cd python-docker-ci-cd-template
-
+   ```
 2. **Build the image:**
 
    ```bash
    docker build -t gold-standard-app .
-
+   ```
 3. ***Run the container:***
 
    ```bash
    docker run -p 8000:8000 gold-standard-app
+   ```
 
 Access the API at: http://localhost:8000
 
