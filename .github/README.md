@@ -20,7 +20,7 @@ This repository demonstrates a professional-grade containerization setup for Pyt
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/SEU_USUARIO/python-docker-ci-cd-template.git](https://github.com/SEU_USUARIO/python-docker-ci-cd-template.git)
+   git clone [https://github.com/thiagonazario/python-docker-ci-cd-template.git](https://github.com/thiagonazario/python-docker-ci-cd-template.git)
    cd python-docker-ci-cd-template
 
 2. **Build the image:**
@@ -35,7 +35,7 @@ This repository demonstrates a professional-grade containerization setup for Pyt
 
 Access the API at: http://localhost:8000
 
-🛡️ CI/CD Workflow
+## 🛡️ CI/CD Workflow
 Every time code is pushed to the main branch, a GitHub Action is triggered to:
 
 1. Initialize a clean Ubuntu runner.
